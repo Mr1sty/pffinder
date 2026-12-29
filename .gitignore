@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+
+# never commit market data or results
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.jsonl
