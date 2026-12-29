@@ -1,0 +1,11 @@
+{
+  "name": "MES",
+  "tick": 0.25,
+  "point_value": 5,
+  "commission": 3.24,
+  "tz": "America/New_York",
+  "entry_start": "09:35",
+  "entry_end": "15:00",
+  "flat": "15:50",
+  "session_roll": "18:00"
+}
